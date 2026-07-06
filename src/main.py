@@ -13,7 +13,7 @@ notes = ["A","B","C","D","E","F","G"]
 def chord_check(x):
     try:
         root, chord, bass = mir.chord.encode(x)
-    except mir_eval.chord.InvalidChordException:
+    except mir.chord.InvalidChordException:
         return -1
     if chord[3] == chord[4]:
         return -1
@@ -48,7 +48,7 @@ def chord_search(bar, prev_chord):
         prev_chord = chords[y]
     return prev_chord
 
-for file_path in root.rglob("0154/salami_chords.txt"):
+for file_path in root.rglob("salami_chords.txt"):
     with file_path.open(encoding="utf-8") as f:
         for line in f:
             line = line.strip()
@@ -64,3 +64,19 @@ for file_path in root.rglob("0154/salami_chords.txt"):
                     cnt -= 1
         last_chord = None
     print(file_path)
+
+print(matrix.sum())
+smoothed = matrix + 1
+transition_probs = smoothed / smoothed.sum(axis=1, keepdims=True)
+
+p = 0.9
+A = numpy.zeros((24, 24))
+for i in range(24):
+    off = transition_probs[i].copy()
+    off[i] = 0
+    off = off / off.sum() * (1 - p)
+    A[i] = off
+    A[i, i] = p
+
+numpy.save("transition_matrix.npy", A)
+numpy.savetxt("transition_matrix.txt", A, delimiter=",", fmt="%.6f")

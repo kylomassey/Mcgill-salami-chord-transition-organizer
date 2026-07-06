@@ -1,11 +1,23 @@
 from pathlib import Path
+import mir_eval as mir
+import numpy
 
 current_directory = str(Path(__file__).parent) + "/billboard"
 root = Path(__file__).parent / "billboard"
 
 transition_count = {}
+matrix = numpy.zeros((24,24))
 last_chord = None
 notes = ["A","B","C","D","E","F","G"]
+
+def chord_check(x):
+    try:
+        root, chord, bass = mir.chord.encode(x)
+    except mir_eval.chord.InvalidChordException:
+        return -1
+    if chord[3] == chord[4]:
+        return -1
+    return root * 2 if chord[4] else root * 2 + 1
 
 def chord_search(bar, prev_chord):
     chords = bar.split()
@@ -23,10 +35,16 @@ def chord_search(bar, prev_chord):
             continue
         transition = prev_chord + "-" + chords[y]
         print(transition)
-        if transition_count.get(transition) is None:
-            transition_count[transition] = 1
-        else:
-            transition_count[transition] += 1
+        a = chord_check(prev_chord)
+        if a != -1:
+            b = chord_check(chords[y])
+            if b != -1: 
+                if transition_count.get(transition) is None:
+                    transition_count[transition] = 1
+                    matrix[a,b] += 1
+                else:
+                    transition_count[transition] += 1
+                    matrix[a,b] += 1
         prev_chord = chords[y]
     return prev_chord
 

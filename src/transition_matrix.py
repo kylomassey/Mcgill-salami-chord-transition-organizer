@@ -48,7 +48,7 @@ def chord_search(bar, prev_chord):
         prev_chord = chords[y]
     return prev_chord
 
-for file_path in root.rglob("salami_chords.txt"):
+for file_path in root.rglob("1217/salami_chords.txt"):
     with file_path.open(encoding="utf-8") as f:
         for line in f:
             line = line.strip()

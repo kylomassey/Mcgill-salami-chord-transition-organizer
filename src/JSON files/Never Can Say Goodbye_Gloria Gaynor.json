@@ -1,0 +1,595 @@
+{
+  "title": "Never Can Say Goodbye",
+  "artist": "Gloria Gaynor",
+  "tonic": [
+    [
+      "C",
+      0,
+      "tonic starts at next line's time"
+    ]
+  ],
+  "metre": "4/4",
+  "segments": [
+    {
+      "start": 0.0,
+      "section": "silence",
+      "chord": null,
+      "end": 0.394739229
+    },
+    {
+      "start": 0.394739229,
+      "section": "intro",
+      "chord": "F:maj7",
+      "end": 8.026281179
+    },
+    {
+      "start": 0.394739229,
+      "section": "intro",
+      "chord": "F:maj7",
+      "end": 8.026281179
+    },
+    {
+      "start": 0.394739229,
+      "section": "intro",
+      "chord": "D:min7",
+      "end": 8.026281179
+    },
+    {
+      "start": 0.394739229,
+      "section": "intro",
+      "chord": "G:sus4(b7)",
+      "end": 8.026281179
+    },
+    {
+      "start": 8.026281179,
+      "section": null,
+      "chord": "C:maj",
+      "end": 11.759523809
+    },
+    {
+      "start": 8.026281179,
+      "section": null,
+      "chord": "C:maj",
+      "end": 11.759523809
+    },
+    {
+      "start": 11.759523809,
+      "section": "verse",
+      "chord": "F:maj7",
+      "end": 19.2492517
+    },
+    {
+      "start": 11.759523809,
+      "section": "verse",
+      "chord": "F:maj7",
+      "end": 19.2492517
+    },
+    {
+      "start": 11.759523809,
+      "section": "verse",
+      "chord": "G:sus4(b7)",
+      "end": 19.2492517
+    },
+    {
+      "start": 11.759523809,
+      "section": "verse",
+      "chord": "G:sus4(b7)",
+      "end": 19.2492517
+    },
+    {
+      "start": 19.2492517,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 26.800362811
+    },
+    {
+      "start": 19.2492517,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 26.800362811
+    },
+    {
+      "start": 19.2492517,
+      "section": null,
+      "chord": "G:sus4(b7)",
+      "end": 26.800362811
+    },
+    {
+      "start": 19.2492517,
+      "section": null,
+      "chord": "G:7",
+      "end": 26.800362811
+    },
+    {
+      "start": 26.800362811,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 34.351201814
+    },
+    {
+      "start": 26.800362811,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 34.351201814
+    },
+    {
+      "start": 26.800362811,
+      "section": null,
+      "chord": "C:min7",
+      "end": 34.351201814
+    },
+    {
+      "start": 26.800362811,
+      "section": null,
+      "chord": "C:min7",
+      "end": 34.351201814
+    },
+    {
+      "start": 34.351201814,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 41.874716553
+    },
+    {
+      "start": 34.351201814,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 41.874716553
+    },
+    {
+      "start": 34.351201814,
+      "section": null,
+      "chord": "C:min7",
+      "end": 41.874716553
+    },
+    {
+      "start": 34.351201814,
+      "section": null,
+      "chord": "C:min7",
+      "end": 41.874716553
+    },
+    {
+      "start": 41.874716553,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 49.432199546
+    },
+    {
+      "start": 41.874716553,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 49.432199546
+    },
+    {
+      "start": 41.874716553,
+      "section": null,
+      "chord": "C:min7",
+      "end": 49.432199546
+    },
+    {
+      "start": 41.874716553,
+      "section": null,
+      "chord": "C:7",
+      "end": 49.432199546
+    },
+    {
+      "start": 49.432199546,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 56.920521541
+    },
+    {
+      "start": 49.432199546,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 56.920521541
+    },
+    {
+      "start": 49.432199546,
+      "section": null,
+      "chord": "D:min7",
+      "end": 56.920521541
+    },
+    {
+      "start": 49.432199546,
+      "section": null,
+      "chord": "G:sus4(b7)",
+      "end": 56.920521541
+    },
+    {
+      "start": 56.920521541,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 64.457210884
+    },
+    {
+      "start": 56.920521541,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 64.457210884
+    },
+    {
+      "start": 56.920521541,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 64.457210884
+    },
+    {
+      "start": 56.920521541,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 64.457210884
+    },
+    {
+      "start": 64.457210884,
+      "section": null,
+      "chord": "D:maj/b7",
+      "end": 72.01755102
+    },
+    {
+      "start": 64.457210884,
+      "section": null,
+      "chord": "Db:maj7/7",
+      "end": 72.01755102
+    },
+    {
+      "start": 64.457210884,
+      "section": null,
+      "chord": "C:maj",
+      "end": 72.01755102
+    },
+    {
+      "start": 64.457210884,
+      "section": null,
+      "chord": "C:maj",
+      "end": 72.01755102
+    },
+    {
+      "start": 72.01755102,
+      "section": "verse",
+      "chord": "F:maj7",
+      "end": 79.670113378
+    },
+    {
+      "start": 72.01755102,
+      "section": "verse",
+      "chord": "F:maj7",
+      "end": 79.670113378
+    },
+    {
+      "start": 72.01755102,
+      "section": "verse",
+      "chord": "G:sus4(b7)",
+      "end": 79.670113378
+    },
+    {
+      "start": 72.01755102,
+      "section": "verse",
+      "chord": "G:sus4(b7)",
+      "end": 79.670113378
+    },
+    {
+      "start": 79.670113378,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 87.17877551
+    },
+    {
+      "start": 79.670113378,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 87.17877551
+    },
+    {
+      "start": 79.670113378,
+      "section": null,
+      "chord": "G:sus4(b7)",
+      "end": 87.17877551
+    },
+    {
+      "start": 79.670113378,
+      "section": null,
+      "chord": "G:7",
+      "end": 87.17877551
+    },
+    {
+      "start": 87.17877551,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 94.735215419
+    },
+    {
+      "start": 87.17877551,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 94.735215419
+    },
+    {
+      "start": 87.17877551,
+      "section": null,
+      "chord": "C:min7",
+      "end": 94.735215419
+    },
+    {
+      "start": 87.17877551,
+      "section": null,
+      "chord": "C:min7",
+      "end": 94.735215419
+    },
+    {
+      "start": 94.735215419,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 102.300136054
+    },
+    {
+      "start": 94.735215419,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 102.300136054
+    },
+    {
+      "start": 94.735215419,
+      "section": null,
+      "chord": "C:min7",
+      "end": 102.300136054
+    },
+    {
+      "start": 94.735215419,
+      "section": null,
+      "chord": "C:min7",
+      "end": 102.300136054
+    },
+    {
+      "start": 102.300136054,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 109.85632653
+    },
+    {
+      "start": 102.300136054,
+      "section": null,
+      "chord": "C:maj7",
+      "end": 109.85632653
+    },
+    {
+      "start": 102.300136054,
+      "section": null,
+      "chord": "C:min7",
+      "end": 109.85632653
+    },
+    {
+      "start": 102.300136054,
+      "section": null,
+      "chord": "C:7",
+      "end": 109.85632653
+    },
+    {
+      "start": 109.85632653,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 117.45
+    },
+    {
+      "start": 109.85632653,
+      "section": null,
+      "chord": "F:maj7",
+      "end": 117.45
+    },
+    {
+      "start": 109.85632653,
+      "section": null,
+      "chord": "D:min7",
+      "end": 117.45
+    },
+    {
+      "start": 109.85632653,
+      "section": null,
+      "chord": "G:sus4(b7)",
+      "end": 117.45
+    },
+    {
+      "start": 117.45,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 124.954104308
+    },
+    {
+      "start": 117.45,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 124.954104308
+    },
+    {
+      "start": 117.45,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 124.954104308
+    },
+    {
+      "start": 117.45,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 124.954104308
+    },
+    {
+      "start": 124.954104308,
+      "section": null,
+      "chord": "D:maj/b7",
+      "end": 132.567052154
+    },
+    {
+      "start": 124.954104308,
+      "section": null,
+      "chord": "Db:maj7/7",
+      "end": 132.567052154
+    },
+    {
+      "start": 124.954104308,
+      "section": null,
+      "chord": "C:maj",
+      "end": 132.567052154
+    },
+    {
+      "start": 124.954104308,
+      "section": null,
+      "chord": "C:maj",
+      "end": 132.567052154
+    },
+    {
+      "start": 132.567052154,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 140.142857142
+    },
+    {
+      "start": 132.567052154,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 140.142857142
+    },
+    {
+      "start": 132.567052154,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 140.142857142
+    },
+    {
+      "start": 132.567052154,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 140.142857142
+    },
+    {
+      "start": 140.142857142,
+      "section": null,
+      "chord": "D:maj/b7",
+      "end": 147.726417233
+    },
+    {
+      "start": 140.142857142,
+      "section": null,
+      "chord": "Db:maj7/7",
+      "end": 147.726417233
+    },
+    {
+      "start": 140.142857142,
+      "section": null,
+      "chord": "C:maj",
+      "end": 147.726417233
+    },
+    {
+      "start": 140.142857142,
+      "section": null,
+      "chord": "C:maj",
+      "end": 147.726417233
+    },
+    {
+      "start": 147.726417233,
+      "section": "interlude",
+      "chord": "F:maj7",
+      "end": 155.315238095
+    },
+    {
+      "start": 147.726417233,
+      "section": "interlude",
+      "chord": "F:maj7",
+      "end": 155.315238095
+    },
+    {
+      "start": 147.726417233,
+      "section": "interlude",
+      "chord": "D:min7",
+      "end": 155.315238095
+    },
+    {
+      "start": 147.726417233,
+      "section": "interlude",
+      "chord": "G:sus4(b7)",
+      "end": 155.315238095
+    },
+    {
+      "start": 155.315238095,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 162.74
+    },
+    {
+      "start": 155.315238095,
+      "section": "chorus",
+      "chord": "C:maj",
+      "end": 162.74
+    },
+    {
+      "start": 155.315238095,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 162.74
+    },
+    {
+      "start": 155.315238095,
+      "section": "chorus",
+      "chord": "C:min7",
+      "end": 162.74
+    },
+    {
+      "start": 162.74,
+      "section": "fadeout",
+      "chord": "D:maj/b7",
+      "end": 170.376349206
+    },
+    {
+      "start": 162.74,
+      "section": "fadeout",
+      "chord": "Db:maj7/7",
+      "end": 170.376349206
+    },
+    {
+      "start": 162.74,
+      "section": "fadeout",
+      "chord": "C:maj",
+      "end": 170.376349206
+    },
+    {
+      "start": 162.74,
+      "section": "fadeout",
+      "chord": "C:maj",
+      "end": 170.376349206
+    },
+    {
+      "start": 170.376349206,
+      "section": null,
+      "chord": "C:maj",
+      "end": 175.984036281
+    },
+    {
+      "start": 170.376349206,
+      "section": null,
+      "chord": "C:maj",
+      "end": 175.984036281
+    },
+    {
+      "start": 170.376349206,
+      "section": null,
+      "chord": "C:min7",
+      "end": 175.984036281
+    },
+    {
+      "start": 170.376349206,
+      "section": null,
+      "chord": "C:min7",
+      "end": 175.984036281
+    },
+    {
+      "start": 175.984036281,
+      "section": "silence",
+      "chord": null,
+      "end": 178.050612244
+    },
+    {
+      "start": 178.050612244,
+      "section": "end",
+      "chord": null
+    }
+  ]
+}

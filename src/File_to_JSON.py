@@ -1,24 +1,13 @@
 from pathlib import Path
-import mir_eval as mir
 import numpy
 import json
 
 current_directory = str(Path(__file__).parent) + "/billboard"
 root = Path(__file__).parent / "billboard"
-
-transition_count = {}
-matrix = numpy.zeros((24,24))
-last_chord = None
-notes = ["A","B","C","D","E","F","G"]
-
-def chord_check(x):
-    try:
-        root, chord, bass = mir.chord.encode(x)
-    except mir.chord.InvalidChordException:
-        return -1
-    if chord[3] == chord[4]:
-        return -1
-    return root * 2 if chord[4] else root * 2 + 1
+all_songs = []
+failed = []
+seen = set()
+dupes = []
 
 def chord_search(line):
     chords = []
@@ -41,43 +30,80 @@ def process_start(line):
 
 for file_path in root.rglob("salami_chords.txt"):
     with file_path.open(encoding="utf-8") as f:
-        song = {}
-        totaltime = 0.0
-        chords = None
-        segments = []
-        sectioncnt = 0
-        for line in f:
-            line = line.strip()
-            if line.lower().startswith("# title:"):
-                line = line[8:].strip()
-                song["title"] = line
-            elif line.lower().startswith("# artist:"):
-                line = line[len("# artist:"):].strip()
-                song["artist"] =  line
-            elif line.lower().startswith("# metre:"):
-                line = line[len("# metre:"):].strip()
-                song["metre"] =  line
-            elif line.lower().startswith("# tonic:"):
-                line = line[len("# tonic:"):].strip()
-                song["tonic"] =  line
-            elif line.strip() == "":
-                pass
-            else:
-                if "|" in line:
-                    x = line.find("|")
-                    x += 1
-                    y = line.find("|", x)
-                    c = line[x:y].strip()
-                    chords = chord_search(c)
-                    line = line[:x].strip()
-                time, section = process_start(line)
-                if chords == None:
-                    segments.append({"start":time, "section":section, "chord":"none"})
-                    sectioncnt += 1
+        try:
+            time = 0.0
+            song = {} 
+            sectioncnt, cnt, time = 0,0,0
+            chords = None
+            segments, tonic, metre = [],[],[]
+
+            for line in f:
+                line = line.strip()
+                if line.lower().startswith("# title:"):
+                    line = line[8:].strip()
+                    song["title"] = line
+                elif line.lower().startswith("# artist:"):
+                    line = line[len("# artist:"):].strip()
+                    song["artist"] =  line
+                elif line.lower().startswith("# metre:"):
+                    line = line[len("# metre:"):].strip()
+                    metre =  line
+                elif line.lower().startswith("# tonic:"):
+                    line = line[len("# tonic:"):].strip()
+                    tonic.append([line,time, "tonic starts at next line's time"])
+                elif line.strip() == "":
+                    continue
                 else:
-                    for chord in chords:
-                        segments.append({"start":time, "section":section, "chord":chord})
-                
-    print(file_path)
+                    if "|" in line:
+                        x = line.find("|")
+                        x += 1
+                        y = line.rfind("|")
+                        c = line[x:y].strip()
+                        chords = chord_search(c)
+                        line = line[:x].strip()
+                    time, section = process_start(line)
+                    if chords == None:
+                        segments.append({"start":time, "section":section, "chord":None})
+                        sectioncnt += 1
+                    else:
+                        #print(chords)
+                        for chord in chords:
+                            segments.append({"start":time, "section":section, "chord":chord})
+                        chords = None
+            for x in range(len(segments)-1):
+                if segments[x]["start"] < segments[x+1]["start"]:
+                    for b in range(cnt,x+1):
+                        segments[b]["end"] = segments[x+1]["start"]
+                    cnt = x+1
+            if {"title": song["title"], "artist": song["artist"]} not in all_songs:
+                all_songs.append({"title": song["title"], "artist": song["artist"]})
+            song["tonic"] = tonic
+            song["metre"] = metre
+            song["segments"] = segments
+            title = song["title"]
+            artist = song["artist"]
+            key = f"{title}_{artist}"
+            if key in seen:
+                dupes.append(key)
+            seen.add(key)
+            save = Path(__file__).parent / "JSON files" / f"{title}_{artist}.json"
+            with save.open("w", encoding="utf-8") as f:
+                json.dump(song, f, indent=2)
+        except Exception as e:
+            failed.append((file_path, str(e)))
+
+print(f"Failed: {len(failed)}")
+for fp, err in failed:
+    print(fp, "->", err)
+
+with open("song_list.txt", "w")as f:
+    for g in all_songs:
+        f.write(f"{g["title"]}:\t {g["artist"]}\n")
+dupes = sorted(dupes)
+with open("dupes.txt", "w")as f:
+    for dupe in dupes:
+        print(dupe)
+        f.write(f"{dupe}\n")
+
 
 

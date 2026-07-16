@@ -1,0 +1,157 @@
+{
+  "title": "Evil Ways",
+  "artist": "Santana",
+  "tonic": [
+    [
+      "G",
+      0,
+      "tonic starts at next line's time"
+    ]
+  ],
+  "metre": "4/4",
+  "segments": [
+    {
+      "start": 0.0,
+      "section": "silence",
+      "chord": null,
+      "end": 0.371519274
+    },
+    {
+      "start": 0.371519274,
+      "section": "verse",
+      "chord": "G:min",
+      "end": 42.939727891
+    },
+    {
+      "start": 0.371519274,
+      "section": "verse",
+      "chord": "C:7",
+      "end": 42.939727891
+    },
+    {
+      "start": 42.939727891,
+      "section": null,
+      "chord": "D:7",
+      "end": 46.935124716
+    },
+    {
+      "start": 42.939727891,
+      "section": null,
+      "chord": "D:7",
+      "end": 46.935124716
+    },
+    {
+      "start": 46.935124716,
+      "section": "verse",
+      "chord": "G:min",
+      "end": 79.658253968
+    },
+    {
+      "start": 46.935124716,
+      "section": "verse",
+      "chord": "C:7",
+      "end": 79.658253968
+    },
+    {
+      "start": 79.658253968,
+      "section": null,
+      "chord": "D:7",
+      "end": 83.734557823
+    },
+    {
+      "start": 79.658253968,
+      "section": null,
+      "chord": "D:7",
+      "end": 83.734557823
+    },
+    {
+      "start": 83.734557823,
+      "section": "solo",
+      "chord": "G:min",
+      "end": 108.411020408
+    },
+    {
+      "start": 83.734557823,
+      "section": "solo",
+      "chord": "C:7",
+      "end": 108.411020408
+    },
+    {
+      "start": 108.411020408,
+      "section": null,
+      "chord": "G:min",
+      "end": 137.113900226
+    },
+    {
+      "start": 108.411020408,
+      "section": null,
+      "chord": "C:7",
+      "end": 137.113900226
+    },
+    {
+      "start": 137.113900226,
+      "section": null,
+      "chord": "G:min",
+      "end": 145.363038548
+    },
+    {
+      "start": 137.113900226,
+      "section": null,
+      "chord": "C:7",
+      "end": 145.363038548
+    },
+    {
+      "start": 137.113900226,
+      "section": null,
+      "chord": "C:7",
+      "end": 145.363038548
+    },
+    {
+      "start": 145.363038548,
+      "section": "verse",
+      "chord": "G:min",
+      "end": 170.084965986
+    },
+    {
+      "start": 145.363038548,
+      "section": "verse",
+      "chord": "C:7",
+      "end": 170.084965986
+    },
+    {
+      "start": 170.084965986,
+      "section": null,
+      "chord": "D:7",
+      "end": 174.131564625
+    },
+    {
+      "start": 170.084965986,
+      "section": null,
+      "chord": "D:7",
+      "end": 174.131564625
+    },
+    {
+      "start": 174.131564625,
+      "section": "fadeout",
+      "chord": "G:min",
+      "end": 235.481292517
+    },
+    {
+      "start": 174.131564625,
+      "section": "fadeout",
+      "chord": "C:7",
+      "end": 235.481292517
+    },
+    {
+      "start": 235.481292517,
+      "section": "silence",
+      "chord": null,
+      "end": 238.282267573
+    },
+    {
+      "start": 238.282267573,
+      "section": "end",
+      "chord": null
+    }
+  ]
+}
